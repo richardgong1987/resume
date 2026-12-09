@@ -36,20 +36,20 @@ Contract assignment through Michael Page Japan
 
 Tokyo, Japan · June 2022 – Present
 
-**Investment management, trading operations and financial analytics platforms**
+**Investment Management, Quantitative Analytics & Trading Systems**
 
-- Work on a portfolio of internal financial applications supporting fixed-income portfolio construction, portfolio and benchmark analysis, securities lending, cash operations, order simulation, and downstream trading-system integration.
-- Develop and maintain backend and full-stack workflows spanning TypeScript/Node.js services, Next.js and Angular interfaces, Java applications, Python batch processing, and SQL Server-backed business data.
-- Support portfolio and risk analysis covering positions, market data, yield curves, pricing, duration and key-rate sensitivities, factor exposures, and benchmark-relative aggregation.
-- Contribute to Python-based financial processing for fixed-income analytics and portfolio/order-generation workflows, incorporating reusable calculation components, data-validation logic, configurable processing stages, and regression testing.
-- Work on multi-asset order and trade workflows, including validation, permission checks, simulation states, transaction consistency, file-based downstream interfaces, and integration with established investment-management systems.
-- Support operational applications for securities lending and fund cash management, bringing together dated position snapshots, broker allocation flows, cash forecasting, subscriptions/redemptions, FX activity, and exception handling.
-- Develop and maintain enterprise deployment automation using GitLab CI/CD, Jenkins and Ansible across Linux and Windows environments, with environment-specific configuration, controlled releases, health checks, deployment logging, and service-lifecycle operations.
-- Address integration and reliability challenges involving Windows authentication, legacy application compatibility, database/file consistency, financial-data quality, long-running batch processing, and production diagnostics.
+- Develop and maintain financial platforms supporting fixed-income portfolio construction, investment analytics, securities lending, cash management, trade simulation and order management.
+- Develop Python-based quantitative calculation pipelines using QuantLib, NumPy, SciPy and pandas for bond valuation, discounted cash flows, yield curve construction and instrument-level risk analytics.
+- Work with financial calculations covering yield curve bootstrapping, spot and forward rates, yield to maturity (YTM), duration, convexity, basis point value (BPV), key rate duration (KRD) and spread sensitivities.
+- Support portfolio and benchmark analytics covering market value, currency exposure, portfolio weights, factor-based risk, covariance matrices, volatility and tracking error.
+- Maintain financial analytics workflows covering fixed-rate, floating-rate, inflation-linked and amortising bonds, asset-backed and mortgage-backed securities, and derivatives including futures, options and swaps.
+- Apply reusable calculation abstractions, market data validation, numerical regression testing and configurable batch processing to support reliable financial analytics.
+- Develop backend and full-stack applications using NestJS, Angular, Next.js, TypeScript, REST APIs and SQL Server, integrating portfolio simulation, order validation, transaction persistence and established investment systems.
+- Develop operational workflows for securities lending, cash forecasting, subscriptions and redemptions, FX transactions, margin management and exception handling.
+- Develop and maintain deployment automation across Linux and Windows using GitLab CI/CD, Ansible, Docker and Apache Airflow, supporting controlled releases, batch orchestration, service lifecycle management and production diagnostics.
 
-**Professional technology exposure:** TypeScript/JavaScript · Node.js / NestJS · Next.js · Angular · Python · QuantLib · pandas · Java · SQL Server · TypeORM · REST APIs · Windows authentication · GitLab CI/CD · Jenkins · Ansible · Docker · Linux · Windows Server
+**Technology Stack:** Python · QuantLib · NumPy · SciPy · pandas · TypeScript/JavaScript · Node.js · NestJS · Angular · Next.js · React · SQL Server · TypeORM · REST APIs · Apache Airflow · GitLab CI/CD · Ansible · Docker · Linux · Windows Server
 
-*The descriptions above summarise engineering areas across several internal systems. Proprietary project names, implementation identifiers and operational details are intentionally omitted.*
 
 ---
 
@@ -118,7 +118,8 @@ Shanghai, China · Aug 2010 – May 2013
 ## Core technologies
 
 - **Professional application development:** Java, Python and TypeScript/JavaScript; Node.js / NestJS, Next.js, Angular, REST APIs and server-side application integration.
-- **Financial engineering:** Fixed-income pricing and risk analytics, QuantLib, pandas, NumPy, yield curves, duration/key-rate sensitivity, portfolio and benchmark analysis, order simulation and securities lending workflows.
+- **Quantitative finance and financial mathematics:** Fixed-income valuation, discounted cash flows, yield curve construction and bootstrapping, duration, convexity, BPV, KRD, spread analytics, portfolio exposure, covariance-based risk, tracking error and financial derivatives.
+- **Quantitative computing:** Python, QuantLib, NumPy, SciPy, pandas, numerical methods, financial calculation pipelines and numerical regression testing.
 - **Data and enterprise integration:** SQL Server, SQL, TypeORM, file-based trade interfaces, authentication and authorisation, legacy financial systems and data-validation pipelines.
 - **Infrastructure and delivery:** GitLab CI/CD, Jenkins, Ansible, Docker, Linux/Windows deployment automation, logging and health monitoring.
 - **Broader programming languages:** **Go (Golang), C#, Rust, Jason/AgentSpeak and Prolog** — spanning earlier professional work, independent engineering and academic study. These complement my Java, Python and TypeScript/JavaScript experience.
